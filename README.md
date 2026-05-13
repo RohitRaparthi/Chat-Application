@@ -304,17 +304,11 @@ npm test
 - [ ] Mobile app (React Native)
 - [ ] End-to-end encryption
 
-## Contributing
+## 👤 Author
 
-Feel free to fork this project and submit pull requests for any improvements.
-
-## License
-
-MIT License
-
-## Support
-
-For issues and questions, please create an issue in the repository.
+**Rohit Raparthi**  
+📧 [rohit.raparthi2003@gmail.com](mailto:rohit.raparthi2003@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/rohit-raparthi/) / [GitHub](https://github.com/RohitRaparthi/)
 
 ---
 

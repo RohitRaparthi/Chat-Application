@@ -39,7 +39,7 @@ export default function ChatWindow({ room }) {
   const fetchMessages = async () => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/messages/room/${room.id}?limit=50`
+        `https://chat-application-rxzm.onrender.com/api/messages/room/${room.id}?limit=50`
       );
       const data = await response.json();
       setMessages(data.messages);

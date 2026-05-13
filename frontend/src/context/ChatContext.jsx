@@ -5,8 +5,8 @@ import axios from 'axios';
 export const AuthContext = createContext();
 export const ChatContext = createContext();
 
-const API_URL = 'http://localhost:5000/api';
-const SOCKET_URL = 'http://localhost:5000';
+const API_URL = 'https://chat-application-rxzm.onrender.com/api';
+const SOCKET_URL = 'https://chat-application-rxzm.onrender.com';
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
